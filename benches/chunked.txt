@@ -1,0 +1,12 @@
+10;first=yes
+0123456789abcdef
+20;second=yes
+0123456789abcdef0123456789abcdef
+8
+short
+18;third=yes
+longer-chunk-data-123456
+0
+Trailer-One: alpha
+Trailer-Two: beta
+

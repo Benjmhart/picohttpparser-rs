@@ -1,0 +1,26 @@
+HTTP/1.1 200 OK
+Host: example.com
+Content-Type: application/json
+Content-Length: 1234
+Date: Wed, 16 Dec 2026 12:00:00 GMT
+Server: pico-benchmark
+Cache-Control: public, max-age=60
+Connection: keep-alive
+ETag: "0123456789abcdef"
+Last-Modified: Wed, 16 Dec 2026 11:00:00 GMT
+X-Request-Id: 0123456789abcdef
+X-Result-One: alpha
+X-Result-Two: beta
+X-Result-Three: gamma
+X-Result-Four: delta
+X-Result-Five: epsilon
+X-Result-Six: zeta
+X-Result-Seven: eta
+X-Result-Eight: theta
+X-Result-Nine: iota
+X-Result-Ten: kappa
+X-Result-Eleven: lambda
+X-Result-Twelve: mu
+X-Fold: first
+ 	continued
+

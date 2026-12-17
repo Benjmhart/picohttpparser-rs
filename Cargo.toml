@@ -1,0 +1,17 @@
+[package]
+name = "picohttpparser-rs"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Safe Rust port of h2o picohttpparser v1.5"
+license = "MIT"
+
+[lib]
+name = "picohttpparser_rs"
+path = "src/lib.rs"
+
+[dependencies]
+
+[profile.release]
+codegen-units = 1
+lto = "thin"
