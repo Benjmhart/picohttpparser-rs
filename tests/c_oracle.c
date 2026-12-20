@@ -94,6 +94,7 @@ static void chunk(char *line, int per_byte) {
 }
 int main(void) {
     char *line = NULL; size_t cap = 0; ssize_t got;
+    setvbuf(stdout, NULL, _IOLBF, 0);
     while ((got = getline(&line, &cap, stdin)) >= 0) {
         while (got > 0 && (line[got - 1] == '\n' || line[got - 1] == '\r')) line[--got] = 0;
         if (!strncmp(line, "request ", 8)) request(line + 8);
